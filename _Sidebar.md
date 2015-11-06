@@ -1,4 +1,6 @@
-### [[Home|Home]]  
+### [[Home|Home]]
+
+***
 
 ## ASP.NET & OWIN
 
@@ -6,7 +8,7 @@
 [[Usage|OWIN Usage]]  
 [[Configuration|OWIN Configuration]]
 
-## Native .NET Applications
+## Native .NET Apps
 
 Coming Soon!
 

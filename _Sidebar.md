@@ -1,4 +1,4 @@
-### Owin.Security.Keycloak
+### Owin Middleware
 
 [[Installation|OWIN Installation]]  
 [[Usage|OWIN Usage]]  

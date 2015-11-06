@@ -1,4 +1,4 @@
-### Owin Middleware
+### ASP.NET / OWIN
 
 [[Installation|OWIN Installation]]  
 [[Usage|OWIN Usage]]  

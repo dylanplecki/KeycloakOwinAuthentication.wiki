@@ -1,4 +1,4 @@
-### ASP.NET / OWIN
+### ASP.NET & Owin
 
 [[Installation|OWIN Installation]]  
 [[Usage|OWIN Usage]]  

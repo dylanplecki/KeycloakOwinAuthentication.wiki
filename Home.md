@@ -7,5 +7,5 @@ From [Keycloak's Website](http://keycloak.jboss.org/):
 
 ## Nuget Package Directory
 
-* [Keycloak ASP.NET & Owin Authentication](https://www.nuget.org/packages/Owin.Security.Keycloak): `https://www.nuget.org/packages/Owin.Security.Keycloak`
+* [Keycloak ASP.NET & OWIN Authentication](https://www.nuget.org/packages/Owin.Security.Keycloak): `https://www.nuget.org/packages/Owin.Security.Keycloak`
 * [Keycloak .NET Native Authentication](https://www.nuget.org): `Coming Soon!`

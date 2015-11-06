@@ -1,1 +1,10 @@
-Welcome to the KeycloakOwinAuthentication wiki!
+Welcome to the Keycloak Owin Authentication wiki!
+
+## The Keycloak Project
+
+From [Keycloak's Website](http://keycloak.jboss.org/):
+> Keycloak is an integrated SSO and IDM for browser apps and RESTful web services, built on top of OAuth 2.0, OpenID Connect, JSON Web Tokens (JWT) and SAML 2.0 specifications. Keycloak has tight integration with a variety of platforms and has an HTTP security proxy service where we don't have tight integration.
+
+## Nuget Package Directory
+
+* [Keycloak Owin Authentication](https://www.nuget.org/packages/Owin.Security.Keycloak): `https://www.nuget.org/packages/Owin.Security.Keycloak`

@@ -8,5 +8,5 @@
 
 Coming Soon!
 
-### Under the Hood Documentation
+### Under-The-Hood Documentation
 

@@ -1,4 +1,4 @@
-## Keycloak Parameters Configuration Reference
+### Keycloak Parameters Configuration Reference
 
 ```c#
 /// <summary>

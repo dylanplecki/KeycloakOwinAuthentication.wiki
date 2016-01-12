@@ -7,7 +7,7 @@ From [Keycloak's Website](http://keycloak.jboss.org/):
 
 ## Nuget Package Directory
 
-* [Keycloak ASP.NET & OWIN Authentication](https://www.nuget.org/packages/Owin.Security.Keycloak):
+* [Keycloak ASP.NET & OWIN Authentication](https://www.nuget.org/packages/Owin.Security.Keycloak): `Owin.Security.Keycloak`
 `https://www.nuget.org/packages/Owin.Security.Keycloak`
-* [Keycloak .NET Native Authentication Library](https://www.nuget.org/packages/KeycloakIdentityModel):
+* [Keycloak .NET Native Authentication Library](https://www.nuget.org/packages/KeycloakIdentityModel): `KeycloakIdentityModel`
 `https://www.nuget.org/packages/KeycloakIdentityModel`

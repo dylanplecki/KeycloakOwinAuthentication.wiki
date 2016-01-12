@@ -13,6 +13,7 @@
 
 * [[Installation|Identity Model Installation]]
 * [[Basic Usage|Identity Model Basic Usage]]
-* [[Command Line App|Command Line App Usage]]
-* [[WinForm App|WinForm App Usage]]
-* [[WPF App|WPF App Usage]]
+* [[CLI App Tutorial|CLI App Tutorial]]
+* [[WPF App Tutorial|WPF App Tutorial]]
+* [[WinForm App Tutorial|WinForm App Tutorial]]
+* [[Library Reference|Identity Model Library Reference]]

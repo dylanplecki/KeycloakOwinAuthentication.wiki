@@ -3,7 +3,7 @@
 ## ASP.NET & OWIN
 
 * [[Installation|OWIN Installation]]
-* [[Usage|OWIN Usage]]
+* [[Basic Usage|OWIN Usage]]
 * [[Configuration|OWIN Configuration]]
 
 ## Native .NET Apps

@@ -5,6 +5,10 @@ Welcome to the Keycloak Owin Authentication wiki!
 From [Keycloak's Website](http://keycloak.jboss.org/):
 > Keycloak is an integrated SSO and IDM for browser apps and RESTful web services, built on top of OAuth 2.0, OpenID Connect, JSON Web Tokens (JWT) and SAML 2.0 specifications. Keycloak has tight integration with a variety of platforms and has an HTTP security proxy service where we don't have tight integration.
 
+## Build Status
+
+All builds and deployments are processed via Appveyor utilizing their Open Source service. The project builds can be browsed on the [Appveyor project website](https://ci.appveyor.com/project/DylanPlecki/keycloakowinauthentication).
+
 ## Nuget Package Directory
 
 * [Keycloak ASP.NET & OWIN Authentication](https://www.nuget.org/packages/Owin.Security.Keycloak): _Owin.Security.Keycloak_

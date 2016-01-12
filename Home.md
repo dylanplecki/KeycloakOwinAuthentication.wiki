@@ -7,6 +7,8 @@ From [Keycloak's Website](http://keycloak.jboss.org/):
 
 ## Build Status
 
+[![Build status](https://ci.appveyor.com/api/projects/status/xf1kvor22ya99h6w?svg=true)](https://ci.appveyor.com/project/DylanPlecki/keycloakowinauthentication)
+
 All builds and deployments are processed via Appveyor utilizing their Open Source service. The project builds can be browsed on the [Appveyor project website](https://ci.appveyor.com/project/DylanPlecki/keycloakowinauthentication).
 
 ## Nuget Package Directory

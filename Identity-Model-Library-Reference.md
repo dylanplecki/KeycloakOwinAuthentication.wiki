@@ -1,3 +1,5 @@
+The entire Identity Model library API is primarily implemented in the `KeycloakIdentity` class, with methods to import, read, modify, and export Keycloak identities.
+
 ## Keycloak Parameters Configuration Reference
 
 ```c#

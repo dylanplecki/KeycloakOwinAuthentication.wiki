@@ -6,7 +6,7 @@
 * [[Basic Usage|ASP.NET Basic Usage]]
 * [[MVC Tutorial | ASP.NET MVC Tutorial]]
 * [[WebAPI Tutorial | ASP.NET WebAPI Tutorial]]
-* [[SPA Tutorial | ASP.NET WebAPI Tutorial]]
+* [[Single Page App Tutorial | ASP.NET WebAPI Tutorial]]
 * [[Configuration Reference|ASP.NET Configuration Reference]]
 
 ## Keycloak Identity Model

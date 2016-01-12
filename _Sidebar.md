@@ -8,7 +8,7 @@
 
 ## Native .NET Apps
 
-Coming Soon!
+* [[Installation|Native Library Installation]]
 
 ## Keycloak Identity Model
 

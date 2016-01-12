@@ -17,4 +17,3 @@
 * [[WPF App Tutorial|WPF App Tutorial]]
 * [[WinForm App Tutorial|WinForm App Tutorial]]
 * [[Library Reference|Identity Model Library Reference]]
-* [[KeycloakParameters Reference|Keycloak Parameters Reference]]

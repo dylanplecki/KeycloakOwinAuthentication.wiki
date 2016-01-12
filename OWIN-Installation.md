@@ -1,4 +1,4 @@
-The OWIN project can be installed via the official NuGet package `Owin.Security.Keycloak` by the integrated NuGet package manager or at the NuGet Gallery [project website](https://www.nuget.org/packages/Owin.Security.Keycloak). After installing this package, please refer to the [[Usage|OWIN-Usage]] and [[Configuration|OWIN-Configuration]] wiki pages.
+The OWIN project can be installed via the official NuGet package `Owin.Security.Keycloak` by the integrated NuGet package manager or at the NuGet Gallery [project website](https://www.nuget.org/packages/Owin.Security.Keycloak). After installing this package and the required & recommended packages listed below, please refer to the [[Usage|OWIN-Usage]] and [[Configuration|OWIN-Configuration]] wiki pages.
 
 If you wish to use this for a native C# application, or just want a basic .NET library for interacting with the Keycloak server, take a look at the `KeycloakIdentityModel` NuGet package below and refer to the Native Application wiki pages.
 

@@ -11,6 +11,8 @@ From [Keycloak's Website](http://keycloak.jboss.org/):
 
 All builds and deployments are processed via Appveyor utilizing their Open Source service. The project builds can be browsed on the [Appveyor project website](https://ci.appveyor.com/project/DylanPlecki/keycloakowinauthentication).
 
+The project utilizes new features introduced in C# 6.0. Thus, the build process of the solution requires Visual Studio 2015+, or any other compiler which targets C# 6.0+.
+
 ## Nuget Package Directory
 
 * [Keycloak ASP.NET & OWIN Authentication](https://www.nuget.org/packages/Owin.Security.Keycloak): _Owin.Security.Keycloak_

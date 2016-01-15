@@ -50,4 +50,34 @@ namespace KeycloakOwinAuthenticationSample
 }
 ```
 5. Go to your Keycloak server in your browser and login as realm admin. Create a new client for your sample MVC application, and set the `Valid Redirect URIs` portion to either your web application's URL followed by a backslash and star (i.e. `http://localhost:5000/*`) or just enter the wildcard character (`*`). Make sure the client uses the `Confidential` authentication type.
-6. Open the `Controllers/HomeController.cs` file in Visual Studio // TODO
+6. Open the `Controllers/HomeController.cs` file in Visual Studio, and edit the `About()` method to the following (you'll have to include the `System.Security.Claims` namespace at the top):
+```c#
+[Authorize]
+public ActionResult About()
+{
+	ViewBag.Message = "Your application description page.";
+
+	var userPrinciple = User as ClaimsPrincipal;
+
+	return View(userPrinciple);
+}
+```
+7. To enable viewing of all claims from Keycloak, edit the `Views/Home/About.cshtml` file and paste the following code (as to overwrite the entire file):
+```html
+@{
+    ViewBag.Title = "About";
+}
+<h2>@ViewBag.Title.</h2>
+<h3>@ViewBag.Message</h3>
+
+@model System.Security.Claims.ClaimsPrincipal
+
+<dl>
+    @foreach (var claim in Model.Claims)
+    {
+        <dt>@claim.Type</dt>
+        <dd>@claim.Value</dd>
+    }
+</dl>
+```
+8. Run the application! If you click on the `About` tab on the navigation bar, you should be redirected to your Keycloak server for authentication, and then returned to the `About` page which will then display all of the claims that Keycloak sent to your application.

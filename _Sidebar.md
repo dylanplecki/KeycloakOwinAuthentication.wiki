@@ -1,6 +1,6 @@
 [[Home|Home]]
 
-## ASP.NET 4.5.2
+## ASP.NET 4.5
 
 * [[Installation|ASP.NET Installation]]
 * [[Basic Usage|ASP.NET Basic Usage]]

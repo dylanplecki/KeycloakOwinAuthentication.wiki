@@ -38,7 +38,7 @@
                     ClientSecret = "98dc575e-2892-46f7-ae53-78018e4352de", // If using public authentication, delete this line
                     VirtualDirectory = "", // Set this if you use a virtual directory when deploying to IIS
         
-                    // Dow-Specific Settings
+                    // Instance-Specific Settings
                     Realm = "master", // Don't change this unless told to do so
                     KeycloakUrl = "https://33.0.0.101/auth", // Enter your Keycloak URL here
         

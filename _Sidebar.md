@@ -9,6 +9,10 @@
 * [[Single Page App Tutorial | ASP.NET WebAPI Tutorial]]
 * [[Configuration Reference|ASP.NET Configuration Reference]]
 
+## ASP.NET 5
+
+Coming soon!
+
 ## Keycloak Identity Model
 
 * [[Installation|Identity Model Installation]]
